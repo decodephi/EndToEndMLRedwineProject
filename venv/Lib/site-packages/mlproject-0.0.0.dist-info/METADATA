@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: mlProject
+Version: 0.0.0
+Summary: A end to end ml project template
+Home-page: https://github.com/decodephi/EndToEndMLRedwineProject
+Author: decodephi
+Author-email: pranabsamanta381@gmail.com
+Project-URL: Bug Tracker, https://github.com/decodephi/EndToEndMLRedwineProject/issues
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: project-url
+Dynamic: summary
+
+# End To End Machine Learning Project (Wine quality Prediction )
+
+
+```bash
+https://github.com/decodephi/EndToEndMLRedwineProject
+```
+
+# Spep 1 - create virtual env 

@@ -1,0 +1,17 @@
+pandas 
+notebook
+numpy
+matplotlib
+scikit-learn
+seaborn
+pyYAML
+requests
+Flask
+joblib
+tqdm
+ensure == 1.0.3
+Flask-Cors
+types-pyYAML
+python-box==6.0.2
+
+-e .

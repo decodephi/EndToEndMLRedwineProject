@@ -6,11 +6,11 @@ import json
 import joblib
 from typing import Any
 from box import ConfigBox
-from ensure import ensure_annotations
+#from ensure import ensure_annotations
 from pathlib import Path
 
 
-@ensure_annotations
+#@ensure_annotations
 def read_yaml(path_to_yaml: Path) -> ConfigBox:
     """read yaml file and return as ConfigBox object
     
@@ -37,7 +37,7 @@ def read_yaml(path_to_yaml: Path) -> ConfigBox:
         raise e
     
     
-@ensure_annotations
+#@ensure_annotations
 def create_directories(path_to_directories: list[Path], verbose=True):
     """create list of directories
     
@@ -52,7 +52,7 @@ def create_directories(path_to_directories: list[Path], verbose=True):
             logger.info(f"created directory at : {path_to_directory}")
             
             
-@ensure_annotations
+#@ensure_annotations
 def save_json(path:Path, data:dict):
     """
     save json data to a file
@@ -67,7 +67,7 @@ def save_json(path:Path, data:dict):
         
     logger.info(f"json file saved at : {path}")
     
-@ensure_annotations
+#@ensure_annotations
 def load_json(path:Path) -> ConfigBox:
     """load json files data
     
@@ -86,7 +86,7 @@ def load_json(path:Path) -> ConfigBox:
     logger.info(f"json file loaded successfully from : {path}")
     return ConfigBox(content)
 
-@ensure_annotations
+#@ensure_annotations
 def save_bin(data:Any, path:Path):
     """save binary file using joblib
     
@@ -99,7 +99,7 @@ def save_bin(data:Any, path:Path):
     logger.info(f"binary file saved at : {path}")
     
     
-@ensure_annotations
+#@ensure_annotations
 def load_bin(path:Path) -> Any:
     """load binary data
 
@@ -114,7 +114,7 @@ def load_bin(path:Path) -> Any:
     logger.info(f"binary file loaded from : {path}")
     return data
 
-@ensure_annotations
+#@ensure_annotations
 def get_size(path:Path) -> str:
     """get size in kb
 
